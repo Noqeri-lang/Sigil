@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+module sigil_test
+
+export function sigilSmoke(): bool {
+    return byteCount() == 16 as usize && textLength() == 36 as usize && hexValid(65 as u8) && versionValid(4 as u8) && variantValid(8 as u8)
+}

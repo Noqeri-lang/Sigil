@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+module sigil
+
+export function byteCount(): usize { return 16 as usize }
+export function textLength(): usize { return 36 as usize }
+export function hexValid(value: u8): bool { return (value >= 48 as u8 && value <= 57 as u8) || (value >= 65 as u8 && value <= 70 as u8) || (value >= 97 as u8 && value <= 102 as u8) }
+export function versionValid(version: u8): bool { return version >= 1 as u8 && version <= 8 as u8 }
+export function variantValid(variant: u8): bool { return variant >= 8 as u8 && variant <= 11 as u8 }
